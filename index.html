@@ -149,6 +149,7 @@
   .employer .cta-box p{font-size:12px;margin-top:9px}
   footer.site{color:var(--muted);font-size:12.5px;padding:22px 0 34px;line-height:1.8}
   footer.site b{color:var(--ink)}
+  .disclaimer-note{font-size:11.5px;color:var(--muted);margin:10px 0 0;line-height:1.6}
 
   /* modal */
   .overlay{position:fixed;inset:0;background:rgba(10,18,16,.55);z-index:60;display:none;align-items:flex-end;justify-content:center}
@@ -665,6 +666,7 @@
       採用お祝い金：ふなぽす経由の応募で採用が決まった方へ運営から10,000円を支給する仕組みを設計中です（試作段階では申請受付・支給はまだ行っていません）。<br>
       企業様向け料金：成果報酬型です。掲載・応募受付は無料で、ふなぽす経由で採用が決まり初出勤が確認できた時点で、採用1名につき50,000円を企業様へ請求します（試作段階では実際の請求はまだ行っていません。税の扱い・支払条件は本運用前に正式にご案内します）。<br>
       対象エリア：船橋市を中心に八千代市・習志野市・鎌ケ谷市・市川市・千葉市西部（隣接範囲は仮置き）／ 対象：パート・アルバイト中心（公共の募集も一部掲載）／ 形態：求人掲載メディア型
+      <p class="disclaimer-note">※本サービスは、Museのサービス終了に伴い終了する可能性があります。</p>
     </footer>
   </div>
 </main>
@@ -973,7 +975,8 @@ function openDetail(id){
     '<h3 class="sec">応募資格・歓迎条件</h3><p class="body">'+esc(j.req)+'</p>'+
     '<h3 class="sec">待遇・条件</h3><p class="body">'+esc(j.treat)+'</p>'+
     '<h3 class="sec">ポイント</h3><div class="tags">'+ j.tags.map(function(t){return "<span>"+esc(t)+"</span>";}).join("") +'</div>'+
-    '<div class="sheet-actions"><button type="button" class="btn-detail" id="detailFav">お気に入り'+(favorites[j.id]?"済み ♥":" ♡")+'</button><button type="button" class="btn-apply" id="detailApply">'+(isReal?"応募の流れを見る":"この求人に応募する")+'</button></div>';
+    '<div class="sheet-actions"><button type="button" class="btn-detail" id="detailFav">お気に入り'+(favorites[j.id]?"済み ♥":" ♡")+'</button><button type="button" class="btn-apply" id="detailApply">'+(isReal?"応募の流れを見る":"この求人に応募する")+'</button></div>'+
+    '<p class="disclaimer-note">※本サービスは、Museのサービス終了に伴い終了する可能性があります。</p>';
   document.getElementById("detailOverlay").classList.add("open");
   document.getElementById("detailClose").addEventListener("click", closeDetail);
   var photoBtn = sheet.querySelector("[data-photo]");
